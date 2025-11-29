@@ -1,0 +1,102 @@
+{
+  "core_app": {
+    "name": "Core App",
+    "description": "The foundation of your product",
+    "requires": [],
+    "cost": 1500,
+    "effects": {
+      "quality": 2
+    }
+  },
+  "social_sharing": {
+    "name": "Social Sharing",
+    "description": "Enable users to share your product on social media",
+    "requires": ["core_app"],
+    "cost": 2000,
+    "effects": {
+      "virality_factor": 0.1
+    }
+  },
+  "ai_recommendations": {
+    "name": "AI Recommendations",
+    "description": "AI-powered personalized recommendations",
+    "requires": ["core_app"],
+    "cost": 5000,
+    "department": "ai",
+    "effects": {
+      "retention_rate": 0.05,
+      "quality": 1
+    }
+  },
+  "premium_subscription": {
+    "name": "Premium Subscription",
+    "description": "Unlock premium features and monetization",
+    "requires": ["core_app"],
+    "cost": 8000,
+    "effects": {
+      "revenue_per_user": 0.2
+    }
+  },
+  "mobile_app": {
+    "name": "Mobile App",
+    "description": "Native mobile application",
+    "requires": ["core_app"],
+    "cost": 6000,
+    "effects": {
+      "users": "random:500-1500",
+      "retention_rate": 0.03
+    }
+  },
+  "analytics_dashboard": {
+    "name": "Analytics Dashboard",
+    "description": "Advanced analytics for users",
+    "requires": ["core_app"],
+    "cost": 3000,
+    "effects": {
+      "quality": 1,
+      "retention_rate": 0.02
+    }
+  },
+  "api_integration": {
+    "name": "API Integration",
+    "description": "Open API for third-party integrations",
+    "requires": ["core_app"],
+    "cost": 4000,
+    "effects": {
+      "hype": 2,
+      "users": "random:200-800"
+    }
+  },
+  "ai_chatbot": {
+    "name": "AI Chatbot",
+    "description": "AI-powered customer support",
+    "requires": ["ai_recommendations"],
+    "cost": 7000,
+    "department": "ai",
+    "effects": {
+      "retention_rate": 0.04,
+      "quality": 2
+    }
+  },
+  "enterprise_features": {
+    "name": "Enterprise Features",
+    "description": "Features for enterprise customers",
+    "requires": ["premium_subscription"],
+    "cost": 12000,
+    "effects": {
+      "revenue_per_user": 0.5,
+      "users": "random:100-500"
+    }
+  },
+  "blockchain_integration": {
+    "name": "Blockchain Integration",
+    "description": "Add blockchain capabilities",
+    "requires": ["core_app"],
+    "cost": 15000,
+    "effects": {
+      "hype": 5,
+      "users": "random:1000-3000"
+    }
+  }
+}
+

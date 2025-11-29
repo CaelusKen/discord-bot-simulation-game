@@ -1,0 +1,184 @@
+{
+    "pivot_arc": {
+      "name": "The Pivot",
+      "triggers": ["low_revenue_30_days"],
+      "events": [
+        {
+          "id": "mentor_appears",
+          "name": "Mentor Appears",
+          "description": "A seasoned entrepreneur offers advice. They suggest pivoting your product strategy.",
+          "choices": [
+            {
+              "text": "Accept the advice and pivot",
+              "effects": {
+                "hype": 2,
+                "quality": 1,
+                "cash": "random:500-1500"
+              }
+            },
+            {
+              "text": "Stay the course",
+              "effects": {
+                "hype": -1
+              }
+            }
+          ]
+        },
+        {
+          "id": "pivot_choice",
+          "name": "Pivot Decision",
+          "description": "You decide to pivot. Choose your new direction.",
+          "choices": [
+            {
+              "text": "Focus on enterprise customers",
+              "effects": {
+                "revenue_per_user": 0.3,
+                "users": -200
+              }
+            },
+            {
+              "text": "Go freemium model",
+              "effects": {
+                "users": "random:500-1500",
+                "revenue_per_user": -0.1
+              }
+            },
+            {
+              "text": "Target new market",
+              "effects": {
+                "hype": 3,
+                "users": "random:300-1000"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "viral_arc": {
+      "name": "Going Viral",
+      "triggers": ["high_hype_50"],
+      "events": [
+        {
+          "id": "celebrity_mentions_you",
+          "name": "Celebrity Mention",
+          "description": "A major celebrity mentions your product on social media!",
+          "choices": [
+            {
+              "text": "Capitalize on the moment",
+              "effects": {
+                "users": "random:2000-5000",
+                "hype": 5
+              }
+            },
+            {
+              "text": "Stay humble and focus on quality",
+              "effects": {
+                "users": "random:1000-3000",
+                "quality": 2,
+                "hype": 2
+              }
+            }
+          ]
+        },
+        {
+          "id": "traffic_overload",
+          "name": "Traffic Overload",
+          "description": "Your servers are struggling under the load!",
+          "choices": [
+            {
+              "text": "Scale infrastructure immediately",
+              "cost": 2000,
+              "effects": {
+                "users": "random:500-1500",
+                "quality": 1
+              }
+            },
+            {
+              "text": "Optimize existing infrastructure",
+              "cost": 500,
+              "effects": {
+                "quality": 1,
+                "users": -300
+              }
+            },
+            {
+              "text": "Do nothing",
+              "effects": {
+                "users": -500,
+                "hype": -2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "competition_arc": {
+      "name": "Competition Heats Up",
+      "triggers": ["competitor_aggressive"],
+      "events": [
+        {
+          "id": "price_war",
+          "name": "Price War",
+          "description": "A competitor launches aggressive pricing. How do you respond?",
+          "choices": [
+            {
+              "text": "Match their prices",
+              "effects": {
+                "revenue_per_user": -0.1,
+                "users": "random:200-800"
+              }
+            },
+            {
+              "text": "Focus on quality instead",
+              "cost": 1000,
+              "effects": {
+                "quality": 2,
+                "hype": 1
+              }
+            },
+            {
+              "text": "Ignore and innovate",
+              "cost": 1500,
+              "effects": {
+                "quality": 3,
+                "hype": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "funding_arc": {
+      "name": "The Funding Journey",
+      "triggers": ["investor_interest"],
+      "events": [
+        {
+          "id": "term_sheet",
+          "name": "Term Sheet",
+          "description": "You receive a term sheet. The terms are... interesting.",
+          "choices": [
+            {
+              "text": "Negotiate better terms",
+              "effects": {
+                "hype": 1
+              }
+            },
+            {
+              "text": "Accept as-is",
+              "effects": {
+                "cash": "random:5000-15000"
+              }
+            },
+            {
+              "text": "Reject and bootstrap",
+              "effects": {
+                "hype": -1,
+                "quality": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+  

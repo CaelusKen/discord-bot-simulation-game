@@ -1,0 +1,159 @@
+{
+  "bug_attack": {
+    "name": "Bug Attack",
+    "chance": 0.05,
+    "description": "A major bug hits your system, causing issues for your users.",
+    "effects": {
+      "users": -200,
+      "quality": -1,
+      "hype": -1
+    }
+  },
+  "viral_spike": {
+    "name": "Viral Spike",
+    "chance": 0.03,
+    "description": "Your feature goes viral on social media!",
+    "effects": {
+      "users": "random:500-2000",
+      "hype": 2
+    }
+  },
+  "security_breach": {
+    "name": "Security Breach",
+    "chance": 0.02,
+    "description": "A security breach has been detected. Your reputation takes a hit.",
+    "effects": {
+      "users": -300,
+      "hype": -2,
+      "quality": -1
+    }
+  },
+  "investor_interest": {
+    "name": "Investor Interest",
+    "chance": 0.04,
+    "description": "An investor shows interest in your startup!",
+    "effects": {
+      "cash": "random:2000-5000",
+      "hype": 3
+    }
+  },
+  "competitor_launch": {
+    "name": "Competitor Launch",
+    "chance": 0.06,
+    "description": "A competitor launches a similar product.",
+    "effects": {
+      "users": -150,
+      "hype": -1
+    }
+  },
+  "positive_review": {
+    "name": "Positive Review",
+    "chance": 0.08,
+    "description": "A tech blog writes a glowing review of your product!",
+    "effects": {
+      "users": "random:300-700",
+      "hype": 2,
+      "quality": 1
+    }
+  },
+  "server_outage": {
+    "name": "Server Outage",
+    "chance": 0.04,
+    "description": "Your servers go down, causing user frustration.",
+    "effects": {
+      "users": -100,
+      "hype": -1
+    }
+  },
+  "feature_request": {
+    "name": "Feature Request",
+    "chance": 0.07,
+    "description": "Users are requesting a popular new feature.",
+    "effects": {
+      "quality": 1,
+      "hype": 1
+    }
+  },
+  "hackathon_win": {
+    "name": "Hackathon Win",
+    "chance": 0.02,
+    "description": "Your team wins a local hackathon!",
+    "effects": {
+      "hype": 3,
+      "users": "random:200-500"
+    }
+  },
+  "data_loss": {
+    "name": "Data Loss",
+    "chance": 0.01,
+    "description": "A critical data loss incident occurs.",
+    "effects": {
+      "users": -400,
+      "quality": -2,
+      "hype": -2
+    }
+  },
+  "feature_deprecated": {
+    "name": "Feature Deprecated",
+    "chance": 0.03,
+    "description": "One of your features has become outdated and users are complaining.",
+    "effects": {
+      "users": -100,
+      "hype": -1
+    }
+  },
+  "critical_bug": {
+    "name": "Critical Bug Discovered",
+    "chance": 0.04,
+    "description": "A critical bug has been discovered in your product!",
+    "effects": {
+      "users": -150,
+      "quality": -1,
+      "hype": -1
+    }
+  },
+  "feature_popular": {
+    "name": "Feature Gains Unexpected Popularity",
+    "chance": 0.03,
+    "description": "One of your features unexpectedly goes viral!",
+    "effects": {
+      "users": "random:500-1500",
+      "hype": 3
+    }
+  },
+  "competitor_feature_steal": {
+    "name": "Competitor Feature Steal",
+    "chance": 0.02,
+    "description": "A competitor copied one of your features!",
+    "effects": {
+      "users": "random:50-200",
+      "hype": -1
+    }
+  },
+  "competitor_marketing": {
+    "name": "Aggressive Marketing",
+    "chance": 0.02,
+    "description": "A competitor launched an aggressive marketing campaign!",
+    "effects": {
+      "users": "random:100-300",
+      "hype": -2
+    }
+  },
+  "competitor_price_war": {
+    "name": "Price War",
+    "chance": 0.02,
+    "description": "A competitor started a price war!",
+    "effects": {
+      "hype": -1
+    }
+  },
+  "competitor_poach": {
+    "name": "Employee Poached",
+    "chance": 0.01,
+    "description": "A competitor poached one of your employees!",
+    "effects": {
+      "hype": -1
+    }
+  }
+}
+

@@ -1,0 +1,211 @@
+{
+  "develop_feature": {
+    "name": "Develop Feature",
+    "description": "Build a new feature for your product",
+    "base_cost": 500,
+    "cooldown": 1,
+    "risk": 0.05,
+    "effects": {
+      "qualityBoost": 1,
+      "userGain": "random:50-200",
+      "burnRateIncrease": 0
+    },
+    "category_modifiers": {
+      "tech": {"qualityBoost": 1.2, "userGain": "random:70-250"},
+      "education": {"qualityBoost": 1.5, "userGain": "random:30-100"},
+      "fnb": {"qualityBoost": 0.5, "userGain": "random:5-50"},
+      "mobile_gaming": {"qualityBoost": 1.3, "userGain": "random:50-300"},
+      "crypto": {"qualityBoost": 1.8, "userGain": "random:50-400"}
+    }
+  },
+  "marketing": {
+    "name": "Marketing Campaign",
+    "description": "Launch a marketing campaign to attract users",
+    "base_cost": 300,
+    "cooldown": 2,
+    "risk": 0.1,
+    "effects": {
+      "hypeBoost": 2,
+      "userGain": "random:100-600"
+    },
+    "category_modifiers": {
+      "tech": {"hypeBoost": 2, "userGain": "random:100-600"},
+      "fnb": {"hypeBoost": 3, "userGain": "random:50-300"},
+      "agency": {"hypeBoost": 4, "userGain": "random:150-700"},
+      "crypto": {"hypeBoost": 5, "userGain": "random:200-1000"}
+    }
+  },
+  "hire_developer": {
+    "name": "Hire Developer",
+    "description": "Hire a new developer to improve product quality",
+    "base_cost": 800,
+    "cooldown": 3,
+    "risk": 0,
+    "effects": {
+      "qualityBoost": 2,
+      "burnRateIncrease": 100
+    },
+    "category_modifiers": {
+      "tech": {"qualityBoost": 2.5, "burnRateIncrease": 120},
+      "mobile_gaming": {"qualityBoost": 2, "burnRateIncrease": 100},
+      "crypto": {"qualityBoost": 3, "burnRateIncrease": 150}
+    }
+  },
+  "upgrade_infrastructure": {
+    "name": "Upgrade Infrastructure",
+    "description": "Scale your infrastructure to handle more users",
+    "base_cost": 1000,
+    "cooldown": 5,
+    "risk": 0.05,
+    "effects": {
+      "userGain": "random:200-500",
+      "burnRateIncrease": 150
+    },
+    "category_modifiers": {
+      "tech": {"userGain": "random:300-700", "burnRateIncrease": 180},
+      "crypto": {"userGain": "random:400-1000", "burnRateIncrease": 200},
+      "ecommerce": {"userGain": "random:150-400", "burnRateIncrease": 150}
+    }
+  },
+  "partnership": {
+    "name": "Form Partnership",
+    "description": "Form a strategic partnership",
+    "base_cost": 600,
+    "cooldown": 3,
+    "risk": 0.1,
+    "effects": {
+      "hypeBoost": 3,
+      "userGain": "random:300-800"
+    },
+    "category_modifiers": {
+      "tech": {"hypeBoost": 3, "userGain": "random:300-800"},
+      "fnb": {"hypeBoost": 2, "userGain": "random:50-200"},
+      "agency": {"hypeBoost": 4, "userGain": "random:150-600"},
+      "education": {"hypeBoost": 2, "userGain": "random:50-150"}
+    }
+  },
+  "research": {
+    "name": "Market Research",
+    "description": "Conduct market research to understand users better",
+    "base_cost": 200,
+    "cooldown": 1,
+    "risk": 0,
+    "effects": {
+      "qualityBoost": 1,
+      "hypeBoost": 1
+    },
+    "category_modifiers": {
+      "education": {"qualityBoost": 2, "hypeBoost": 2},
+      "agency": {"qualityBoost": 1.5, "hypeBoost": 2},
+      "health": {"qualityBoost": 1.2, "hypeBoost": 1}
+    }
+  },
+  "product_launch": {
+    "name": "Product Launch",
+    "description": "Launch a major product update",
+    "base_cost": 1200,
+    "cooldown": 7,
+    "risk": 0.2,
+    "effects": {
+      "qualityBoost": 3,
+      "hypeBoost": 4,
+      "userGain": "random:500-1500"
+    },
+    "category_modifiers": {
+      "tech": {"qualityBoost": 3, "hypeBoost": 5, "userGain": "random:700-2000"},
+      "mobile_gaming": {"qualityBoost": 2, "hypeBoost": 4, "userGain": "random:500-1500"},
+      "crypto": {"qualityBoost": 4, "hypeBoost": 6, "userGain": "random:1000-3000"}
+    }
+  },
+  "customer_support": {
+    "name": "Improve Customer Support",
+    "description": "Invest in better customer support",
+    "base_cost": 400,
+    "cooldown": 2,
+    "risk": 0,
+    "effects": {
+      "qualityBoost": 2,
+      "userGain": "random:50-300"
+    },
+    "category_modifiers": {
+      "fnb": {"qualityBoost": 3, "userGain": "random:50-400"},
+      "education": {"qualityBoost": 2.5, "userGain": "random:30-200"},
+      "health": {"qualityBoost": 2, "userGain": "random:20-100"}
+    }
+  },
+  "patch_bug": {
+    "name": "Patch Bug",
+    "description": "Fix a critical bug in your product",
+    "base_cost": 400,
+    "cooldown": 1,
+    "risk": 0,
+    "effects": {
+      "qualityBoost": 1,
+      "bugFix": true
+    },
+    "category_modifiers": {
+      "tech": {"qualityBoost": 1.2},
+      "mobile_gaming": {"qualityBoost": 1.5},
+      "crypto": {"qualityBoost": 1.8}
+    }
+  },
+  "maintain_feature": {
+    "name": "Maintain Feature",
+    "description": "Perform maintenance on existing features",
+    "base_cost": 300,
+    "cooldown": 1,
+    "risk": 0,
+    "effects": {"qualityBoost": 1},
+    "category_modifiers": {}
+  },
+  "refactor_code": {
+    "name": "Refactor Code",
+    "description": "Improve code quality and reduce technical debt",
+    "base_cost": 600,
+    "cooldown": 2,
+    "risk": 0.05,
+    "effects": {"qualityBoost": 2},
+    "category_modifiers": {
+      "tech": {"qualityBoost": 2.5},
+      "mobile_gaming": {"qualityBoost": 2},
+      "crypto": {"qualityBoost": 3}
+    }
+  },
+
+  "unique_fnb_action": {
+    "name": "Launch New Menu",
+    "description": "Create and release a new menu item",
+    "base_cost": 500,
+    "cooldown": 3,
+    "risk": 0.1,
+    "effects": {"hypeBoost": 2, "userGain": "random:50-200"},
+    "category_modifiers": {"fnb": {"hypeBoost": 3, "userGain": "random:70-300"}}
+  },
+  "unique_real_estate_action": {
+    "name": "Buy Property",
+    "description": "Acquire a new property for expansion",
+    "base_cost": 1500,
+    "cooldown": 5,
+    "risk": 0.2,
+    "effects": {"userGain": "random:5-50", "burnRateIncrease": 100},
+    "category_modifiers": {"real_estate": {"userGain": "random:10-100", "burnRateIncrease": 120}}
+  },
+  "unique_crypto_action": {
+    "name": "Launch Token",
+    "description": "Release a crypto token to the market",
+    "base_cost": 2000,
+    "cooldown": 7,
+    "risk": 0.3,
+    "effects": {"hypeBoost": 5, "userGain": "random:100-1000"},
+    "category_modifiers": {"crypto": {"hypeBoost": 6, "userGain": "random:200-2000"}}
+  },
+  "unique_education_action": {
+    "name": "Open Online Course",
+    "description": "Launch a new online course to attract users",
+    "base_cost": 700,
+    "cooldown": 3,
+    "risk": 0.1,
+    "effects": {"qualityBoost": 2, "userGain": "random:30-150"},
+    "category_modifiers": {"education": {"qualityBoost": 2.5, "userGain": "random:50-200"}}
+  }
+}
